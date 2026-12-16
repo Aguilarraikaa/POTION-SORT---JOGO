@@ -322,7 +322,6 @@ int validarEMover(Jogo *j, int origem, int destino) { // verifica as regras e re
         return 0;
     }
 
-    // guarda a cor da pocao que vai sair da origem
     corOrig = j->frascos[linhaTopoOrig][idxOrig];
 
     // se o destino nao esta vazio, a cor do topo precisa ser igual a da origem
