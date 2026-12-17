@@ -70,13 +70,10 @@ void pausarTela(void) {  // pausa a tela ate o jogador pressionar enter
 
 void removerEnter(char texto[]) { // substitui o '\n' lido pelo fgets pelo fim de string '\0'
     int i = 0;
-    while (texto[i] != '\0') {
-        if (texto[i] == '\n') {
-            texto[i] = '\0';
-            break;
-        }
+    while (texto[i] != '\0' && texto[i] != '\n'){
         i++;
     }
+    texto[i] = '\0';
 }
 
 void exibirCabecalho(void) { // desenha a moldura superior com o nome do jogo
